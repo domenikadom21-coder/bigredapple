@@ -1,0 +1,66 @@
+:root{--red:#d9362b;--paper:#fbf6ec;--ink:#11100e;--muted:#756f68;--line:rgba(17,16,14,.18)}
+body{background:var(--paper)}
+.site-header{background:rgba(251,246,236,.94)}
+.wordmark-mark{background:var(--red);overflow:hidden}
+.wordmark-mark img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(2.35)}
+.hero-sticker{background:var(--paper);border:1px solid rgba(17,16,14,.12);padding:0;box-shadow:0 22px 50px rgba(83,33,20,.14);transform:rotate(-7deg)}
+.hero-sticker img{width:100%;height:100%;display:block;object-fit:cover;border-radius:50%}
+.hero-sticker span,.hero-sticker small{display:none}
+.hero-frame img,.contact-photo img{filter:saturate(.72) contrast(1.02)}
+.ticker,.booking,.reviews{background:var(--red)}
+.services-section{background:#f0e9dd}
+.price-note{max-width:1340px;margin:70px auto 0;padding:30px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr 1.7fr 1.25fr;gap:30px;align-items:center}
+.price-note span{font-family:var(--mono);font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:var(--red)}
+.price-note strong{font-size:clamp(28px,3.2vw,48px);letter-spacing:-.06em;font-weight:600}
+.price-note p{margin:0;font-size:12px;line-height:1.6;color:var(--muted);max-width:260px}
+.service-tools{margin-top:26px}
+.display-copy em,.hero h1 em,h2 em{color:var(--red)}
+.hero h1 em,.display-copy em,h2 em{font-style:italic}
+.hero h1,.services-head h2,.levels h2,.contacts h2,.booking h2{font-weight:700}
+.footer-logo img{filter:none}
+@media(max-width:900px){.price-note{grid-template-columns:1fr 1fr}.price-note p{grid-column:2}.service-tools{margin-top:26px}}
+@media(max-width:600px){.price-note{display:block;margin-top:55px}.price-note strong{display:block;margin:10px 0}.price-note p{max-width:none}.hero-sticker{width:102px;height:102px}}
+
+/* Show the complete apple-and-branches composition in section 06. */
+.gift-visual{height:500px;background:#fbf6ec}
+.gift-visual img{object-fit:contain;padding:18px}
+@media(max-width:600px){.gift-visual{height:360px}.gift-visual img{padding:10px}}
+
+.masters-section{padding:145px 5vw 160px;background:#f0e9dd}
+.masters-intro{align-items:end;padding:0}
+.masters-intro h2{font-size:clamp(40px,4.5vw,66px);line-height:1;letter-spacing:-.07em;margin:0}
+.masters-intro .services-note{align-self:end}
+.masters-grid{max-width:1340px;margin:72px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.master-card{background:#fbf6ec;min-height:425px;border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
+.master-card:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(17,16,14,.1)}
+.master-card>img{width:138px;height:138px;object-fit:cover;border-radius:50%;align-self:center;margin:28px auto 0;border:1px solid rgba(17,16,14,.14)}
+.master-card-body{padding:24px 26px 25px;display:flex;flex-direction:column;flex:1}
+.master-card h3{font-size:22px;letter-spacing:-.05em;margin:0 0 6px}
+.master-role{color:var(--muted);font-size:13px;margin:0 0 15px}
+.master-rating{font-family:var(--mono);font-size:13px;color:#d98d22;margin:0 0 14px;letter-spacing:.08em}.master-rating span{color:var(--muted);font-size:10px;letter-spacing:0;margin-left:8px}
+.master-note{font-size:12px;line-height:1.55;color:var(--muted);margin:0 0 18px}
+.master-card a{font-family:var(--mono);font-size:10px;color:var(--red);text-transform:uppercase;letter-spacing:.06em;margin-top:auto}
+.master-card:nth-child(4),.master-card:nth-child(7){background:var(--red);color:white;border-color:var(--red)}
+.master-card:nth-child(4) .master-role,.master-card:nth-child(4) .master-note,.master-card:nth-child(7) .master-role,.master-card:nth-child(7) .master-note{color:#fff9}.master-card:nth-child(4) .master-rating,.master-card:nth-child(7) .master-rating{color:#fff}.master-card:nth-child(4) .master-rating span,.master-card:nth-child(7) .master-rating span,.master-card:nth-child(4) a,.master-card:nth-child(7) a{color:#fff9}
+@media(max-width:900px){.masters-section{padding:110px 5vw}.masters-intro{grid-template-columns:1fr 2fr}.masters-grid{grid-template-columns:repeat(2,1fr);margin-top:55px}}
+@media(max-width:600px){.masters-section{padding:90px 22px}.masters-intro{display:block}.masters-intro .section-label{margin-bottom:42px}.masters-intro .services-note{margin-top:28px}.masters-grid{grid-template-columns:1fr;margin-top:48px;gap:14px}.master-card{min-height:390px}.master-card>img{width:126px;height:126px}}
+
+/* The real team replaces the abstract level cards as section 03. */
+.levels{display:none}
+.master-card:nth-child(4),.master-card:nth-child(7){background:#fbf6ec;color:var(--ink);border-color:var(--line)}
+.master-card:nth-child(4) .master-role,.master-card:nth-child(4) .master-note,.master-card:nth-child(7) .master-role,.master-card:nth-child(7) .master-note{color:var(--muted)}
+.master-card:nth-child(4) .master-rating,.master-card:nth-child(7) .master-rating{color:#d98d22}
+.master-card:nth-child(4) .master-rating span,.master-card:nth-child(7) .master-rating span,.master-card:nth-child(4) a,.master-card:nth-child(7) a{color:var(--muted)}
+.gift{padding-top:105px;padding-bottom:110px}
+.gift-visual{height:390px}
+.gift-visual span{display:none}
+.section-visual{display:flex;flex-direction:column;align-self:start;min-width:0}
+.section-photo{display:block;width:100%;height:190px;object-fit:cover;margin-top:30px;filter:saturate(.78)}
+.intro .section-photo{height:230px}
+.services-head .section-photo{height:175px}
+.services-section .services-head{padding-bottom:70px;border-bottom:1px solid var(--line)}
+.services-section .services-head{align-items:start}
+.services-section .services-note{align-self:start;margin-top:26px;max-width:360px}
+.services-section .service-tools{margin-top:70px}
+@media(max-width:900px){.section-photo{height:165px}.intro .section-photo{height:200px}}
+@media(max-width:600px){.gift{padding-top:80px;padding-bottom:85px}.gift-visual{height:310px}.section-photo,.intro .section-photo,.services-head .section-photo{height:190px;margin:26px 0 38px}.services-section .services-head{padding-bottom:48px}.services-section .service-tools{margin-top:48px}}
